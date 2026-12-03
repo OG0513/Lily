@@ -1,14 +1,7 @@
-// Show a helpful placeholder if the Blender render has not been uploaded yet.
-const lilyImage = document.getElementById("lily-image");
-const fallback = document.getElementById("image-fallback");
+const replayButton = document.querySelector(".replay");
+const plant = document.querySelector(".plant");
 
-lilyImage.addEventListener("error", () => {
-  lilyImage.hidden = true;
-  fallback.hidden = false;
+replayButton.addEventListener("click", () => {
+  const freshPlant = plant.cloneNode(true);
+  plant.replaceWith(freshPlant);
 });
-
-lilyImage.addEventListener("load", () => {
-  lilyImage.hidden = false;
-  fallback.hidden = true;
-});
-

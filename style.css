@@ -38,20 +38,36 @@ body {
 }
 
 
+
 #garden {
     display: block;
-    white-space: pre;
+    white-space: pre !important;
     width: max-content;
-    min-width: 0;
     max-width: none;
     overflow: visible;
-    text-align: left;
 
     font-family: monospace;
     font-size: 10px;
     line-height: 1.1;
     letter-spacing: 0;
+
+    text-align: left;
 }
+
+.ascii-row {
+    display: block;
+    white-space: pre !important;
+    height: 11px;
+    line-height: 11px;
+    word-break: normal;
+    overflow-wrap: normal;
+}
+
+.ascii-row span {
+    display: inline;
+    white-space: pre;
+}
+
 
 
 button {

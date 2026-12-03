@@ -13,46 +13,11 @@ const SPEED = 100;       // Lower = faster growth
 const BLOOM_SPEED = 120; // Lower = faster blooming
 
 const flowers = [
-    {
-        x: 12, y: 8,
-        height: 22,
-        curve: -2,
-        color: "#ff4f9a",
-        center: "#ffe99b",
-        type: "rose"
-    },
-    {
-        x: 25, y: 5,
-        height: 25,
-        curve: 2,
-        color: "#b78aff",
-        center: "#fff0a0",
-        type: "daisy"
-    },
-    {
-        x: 38, y: 9,
-        height: 21,
-        curve: -1,
-        color: "#ff9a58",
-        center: "#fff1a0",
-        type: "rose"
-    },
-    {
-        x: 51, y: 6,
-        height: 24,
-        curve: 2,
-        color: "#6edaff",
-        center: "#fff1a0",
-        type: "daisy"
-    },
-    {
-        x: 64, y: 11,
-        height: 19,
-        curve: -2,
-        color: "#ff75bd",
-        center: "#fff0a0",
-        type: "rose"
-    }
+    {x: 10, y: 9, height: 22, curve: -2, color: "#ff4f9a", center: "#ffe99b", type: "rose"},
+    {x: 23, y: 5, height: 26, curve: 2, color: "#b78aff", center: "#fff0a0", type: "daisy"},
+    {x: 36, y: 10, height: 21, curve: -1, color: "#ff9a58", center: "#fff1a0", type: "rose"},
+    {x: 49, y: 6, height: 25, curve: 2, color: "#6edaff", center: "#fff1a0", type: "daisy"},
+    {x: 62, y: 11, height: 20, curve: -2, color: "#ff75bd", center: "#fff0a0", type: "rose"}
 ];
 
 // ==========================================

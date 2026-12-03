@@ -81,17 +81,19 @@ function draw(x,y,char,color) {
     }
 }
 
+
 function render() {
     garden.innerHTML = grid.map(row =>
         row.map(cell => {
-            if(cell.char === " ") return " ";
+            if (cell.char === " ") {
+                return " ";
+            }
 
-            return `<span style="color:${cell.color}">
-                ${cell.char}
-            </span>`;
+            return `<span style="color:${cell.color}">${cell.char}</span>`;
         }).join("")
     ).join("\n");
 }
+
 
 function sleep(ms){
     return new Promise(resolve => setTimeout(resolve,ms));

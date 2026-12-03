@@ -37,13 +37,19 @@ body {
     opacity: 0.8;
 }
 
-#garden {
-white-space: pre;
-font-size: clamp(5px, 1.2vw, 12px);
-line-height: 1.05;
-text-align: center;
-text-shadow: 0 0 7px currentColor;
-filter: drop-shadow(0 0 5px #55d99533);
+##garden {
+    white-space: pre;
+    width: 100%;
+    max-width: 100vw;
+    overflow-x: auto;
+    text-align: center;
+
+    font-family: monospace;
+    font-size: clamp(5px, 1.6vw, 12px);
+    line-height: 1.1;
+
+    display: block;
+    margin: 0 auto;
 }
 
 button {

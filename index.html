@@ -1,104 +1,22 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#03040b">
-  <title>Something Beautiful Gets Compiled</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASCII Flower Garden</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main class="stage">
-    <h1>Something beautiful gets compiled. <span>🌷</span></h1>
-    <section class="specimen">
-      <div class="label">LILIUM ORIENTALIS <span>· DIGITAL BOTANICAL STUDY</span></div>
-      <div class="flower-window">
-        <svg class="plant" viewBox="0 0 600 850" role="img" aria-label="A lily growing from a wireframe into a coloured flower">
-          <defs>
-            <linearGradient id="stem" x1="0" y1="1" x2="0" y2="0">
-              <stop stop-color="#07552d"/><stop offset=".55" stop-color="#19d65b"/><stop offset="1" stop-color="#9cff9b"/>
-            </linearGradient>
-            <linearGradient id="petal" x1="0" y1="1" x2="1" y2="0">
-              <stop stop-color="#fff7f7"/><stop offset=".48" stop-color="#fffdf7"/><stop offset=".76" stop-color="#f8a4c9"/><stop offset="1" stop-color="#b51e68"/>
-            </linearGradient>
-            <radialGradient id="throat">
-              <stop stop-color="#a90053"/><stop offset=".58" stop-color="#ec5a9d"/><stop offset="1" stop-color="#fff0f5" stop-opacity="0"/>
-            </radialGradient>
-            <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
-              <feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-            </filter>
-            <g id="openBloom">
-              <g class="petal-shapes">
-                <path d="M0 0 C-28 -35 -58 -105 -40 -153 C-29 -183 -7 -164 0 -126 C7 -164 29 -183 40 -153 C58 -105 28 -35 0 0Z" />
-                <path d="M0 0 C-38 -18 -118 -40 -153 -14 C-179 5 -155 29 -120 23 C-151 47 -144 70 -116 66 C-77 59 -28 24 0 0Z" transform="rotate(-60)"/>
-                <path d="M0 0 C-38 -18 -118 -40 -153 -14 C-179 5 -155 29 -120 23 C-151 47 -144 70 -116 66 C-77 59 -28 24 0 0Z" transform="rotate(60)"/>
-                <path d="M0 0 C-28 -35 -58 -105 -40 -153 C-29 -183 -7 -164 0 -126 C7 -164 29 -183 40 -153 C58 -105 28 -35 0 0Z" transform="rotate(120)"/>
-                <path d="M0 0 C-38 -18 -118 -40 -153 -14 C-179 5 -155 29 -120 23 C-151 47 -144 70 -116 66 C-77 59 -28 24 0 0Z" transform="rotate(180)"/>
-                <path d="M0 0 C-38 -18 -118 -40 -153 -14 C-179 5 -155 29 -120 23 C-151 47 -144 70 -116 66 C-77 59 -28 24 0 0Z" transform="rotate(240)"/>
-              </g>
-              <ellipse class="throat" cx="0" cy="-3" rx="47" ry="39"/>
-              <g class="veins">
-                <path d="M0 0 Q-8 -75 0 -158 M0 0 Q-55 -38 -132 -18 M0 0 Q55 -38 132 -18 M0 0 Q-45 40 -103 53 M0 0 Q45 40 103 53"/>
-              </g>
-              <g class="stamens">
-                <path d="M-8 0 Q-28 -70 -47 -105 M-3 0 Q-13 -84 -18 -116 M4 0 Q10 -83 17 -117 M9 0 Q29 -65 49 -100"/>
-                <ellipse cx="-48" cy="-107" rx="7" ry="13" transform="rotate(-25 -48 -107)"/>
-                <ellipse cx="-18" cy="-118" rx="7" ry="13"/>
-                <ellipse cx="17" cy="-119" rx="7" ry="13"/>
-                <ellipse cx="50" cy="-102" rx="7" ry="13" transform="rotate(25 50 -102)"/>
-                <path d="M0 0 Q0 -72 0 -126" class="pistil"/>
-                <circle cx="0" cy="-130" r="7" class="stigma"/>
-              </g>
-              <g class="freckles">
-                <circle cx="-40" cy="-24" r="3"/><circle cx="-29" cy="-36" r="2.5"/><circle cx="-51" cy="-43" r="2"/>
-                <circle cx="40" cy="-24" r="3"/><circle cx="29" cy="-36" r="2.5"/><circle cx="51" cy="-43" r="2"/>
-                <circle cx="-18" cy="-52" r="2"/><circle cx="18" cy="-52" r="2"/>
-              </g>
-            </g>
-            <g id="bud">
-              <path d="M0 0 C-40 -40 -34 -115 0 -166 C34 -115 40 -40 0 0Z"/>
-              <path d="M0 0 Q-10 -85 0 -166 M0 0 Q-28 -90 0 -166 M0 0 Q28 -90 0 -166"/>
-            </g>
-          </defs>
 
-          <!-- Green structure grows from the bottom -->
-          <g class="greenery">
-            <path class="stemline" d="M294 835 C288 650 307 470 300 260"/>
-            <path class="stemline second" d="M313 835 C308 650 326 470 316 280"/>
-            <path class="leaf" d="M300 690 Q190 610 78 647 Q192 682 300 690Z"/>
-            <path class="leaf" d="M308 610 Q410 535 526 568 Q412 617 308 610Z"/>
-            <path class="leaf" d="M300 520 Q200 455 120 480 Q205 530 300 520Z"/>
-            <path class="leaf" d="M314 450 Q395 390 486 413 Q402 461 314 450Z"/>
-            <path class="leaf" d="M300 755 Q230 700 177 714 Q240 766 300 755Z"/>
-            <path class="leaf" d="M315 770 Q384 704 456 725 Q392 778 315 770Z"/>
-            <path class="branch" d="M300 355 Q245 295 188 214 M312 370 Q372 305 428 216 M300 420 Q238 390 175 348"/>
-          </g>
+    <main class="container">
+        <div class="heading">A DIGITAL GARDEN</div>
 
-          <!-- Wireframe stage -->
-          <g class="wire" fill="none">
-            <g transform="translate(190 215) rotate(-12) scale(.82)"><use href="#openBloom"/></g>
-            <g transform="translate(425 245) rotate(18) scale(.72)"><use href="#openBloom"/></g>
-            <g transform="translate(175 365) rotate(-25) scale(.62)"><use href="#openBloom"/></g>
-            <g transform="translate(370 180) rotate(12) scale(.45)"><use href="#bud"/></g>
-            <g transform="translate(245 165) rotate(-10) scale(.36)"><use href="#bud"/></g>
-          </g>
+        <pre id="garden"></pre>
 
-          <!-- Coloured flower appears after the wireframe has been drawn -->
-          <g class="finished">
-            <g transform="translate(190 215) rotate(-12) scale(.82)"><use href="#openBloom"/></g>
-            <g transform="translate(425 245) rotate(18) scale(.72)"><use href="#openBloom"/></g>
-            <g transform="translate(175 365) rotate(-25) scale(.62)"><use href="#openBloom"/></g>
-            <g class="bud-colour" transform="translate(370 180) rotate(12) scale(.45)"><use href="#bud"/></g>
-            <g class="bud-colour" transform="translate(245 165) rotate(-10) scale(.36)"><use href="#bud"/></g>
-          </g>
-          <g class="glints"><circle cx="105" cy="310" r="3"/><circle cx="500" cy="345" r="2"/><circle cx="140" cy="535" r="2"/><circle cx="470" cy="650" r="3"/><circle cx="220" cy="760" r="2"/></g>
-        </svg>
-      </div>
-      <div class="caption"><span>01 — FORMING</span><span>02 — BLOOMING</span><span>03 — COMPLETE</span></div>
-      <button class="replay" type="button">↻ &nbsp; REPLAY GROWTH</button>
-    </section>
-    <footer>FLORA / STUDIES <span>A DIGITAL BOTANICAL PORTRAIT</span></footer>
-  </main>
-  <script src="script.js"></script>
+        <button id="replay">GROW AGAIN</button>
+    </main>
+
+    <script src="script.js"></script>
 </body>
 </html>

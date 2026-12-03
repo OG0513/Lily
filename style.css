@@ -38,31 +38,33 @@ body {
 }
 
 #garden {
-    white-space: pre;
-    font-size: clamp(6px, 1.35vw, 13px);
-    line-height: 1.1;
-    text-align: center;
-    text-shadow: 0 0 8px currentColor;
+white-space: pre;
+font-size: clamp(5px, 1.2vw, 12px);
+line-height: 1.05;
+text-align: center;
+text-shadow: 0 0 7px currentColor;
+filter: drop-shadow(0 0 5px #55d99533);
 }
 
 button {
-    background: transparent;
-    color: #9bdfb6;
-    border: 1px solid #47745b;
-    padding: 12px 25px;
-    border-radius: 30px;
-    letter-spacing: 2px;
-    cursor: pointer;
-    transition: 0.3s;
+background: rgba(10,25,18,0.7);
+color: #a7f5c6;
+border: 1px solid #4b936b;
+padding: 12px 28px;
+border-radius: 30px;
+letter-spacing: 3px;
+font-family: monospace;
+cursor: pointer;
+transition: 0.3s ease;
+box-shadow: 0 0 15px #42d98b22;
 }
-
 button:hover {
-    background: #173a29;
-    box-shadow: 0 0 20px #42d98b;
+background: #163c29;
+box-shadow: 0 0 25px #42d98b77;
+transform: scale(1.04);
 }
-
-@media (max-width: 600px) {
-    #garden {
-        font-size: 6px;
-    }
+button:disabled {
+opacity: 0.5;
+cursor: wait;
+}
 }

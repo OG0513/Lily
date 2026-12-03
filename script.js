@@ -82,16 +82,26 @@ function draw(x,y,char,color) {
 }
 
 
-function render() {
-    garden.innerHTML = grid.map(row =>
-        row.map(cell => {
-            if (cell.char === " ") {
-                return " ";
-            }
 
-            return `<span style="color:${cell.color}">${cell.char}</span>`;
-        }).join("")
-    ).join("\n");
+function render() {
+    garden.replaceChildren();
+
+    grid.forEach(row => {
+        const line = document.createElement("div");
+
+        line.className = "ascii-row";
+
+        row.forEach(cell => {
+            const character = document.createElement("span");
+
+            character.textContent = cell.char;
+            character.style.color = cell.color || "transparent";
+
+            line.appendChild(character);
+        });
+
+        garden.appendChild(line);
+    });
 }
 
 

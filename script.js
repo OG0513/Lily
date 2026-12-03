@@ -9,8 +9,8 @@ const replay = document.getElementById("replay");
 const W = 75;
 const H = 34;
 
-const SPEED = 55;       // Lower = faster growth
-const BLOOM_SPEED = 75; // Lower = faster blooming
+const SPEED = 100;       // Lower = faster growth
+const BLOOM_SPEED = 120; // Lower = faster blooming
 
 const flowers = [
     {

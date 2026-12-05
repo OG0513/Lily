@@ -313,7 +313,7 @@ bf.add(new THREE.Points(new THREE.BufferGeometry().setAttribute('position',new T
 vertexShader:`uniform float uSize;void main(){vec4 mv=modelViewMatrix*vec4(position,1.);gl_PointSize=uSize/-mv.z;gl_Position=projectionMatrix*mv;}`,
 fragmentShader:`precision highp float;uniform float uTime;void main(){float d=length(gl_PointCoord-.5)*2.;float a=exp(-d*d*4.5)*(.2+.06*sin(uTime*2.2));gl_FragColor=vec4(pow(vec3(.15,.5,1.),vec3(2.2))*a*2.,1.);}`})));
 bf.traverse(o=>o.frustumCulled=false);bf.visible=false;plant.add(bf);
-const BT0=9.5,FLY=12,BS=.45;let tgt,path,bInit=false,bLast=0;
+const BT0=7.5,FLY=9,BS=.45;let tgt,path,bInit=false,bLast=0;
 function pickFlower(){bInit=false;   // never the same flower twice in a row (remembered between runs when storage is available)
   let last=-1;try{last=+(localStorage.getItem('lilyLast')??-1);}catch(e){}
   const ok=LAND.map((_,i)=>i).filter(i=>i!==last),i=ok[Math.floor(Math.random()*ok.length)];
